@@ -1,0 +1,3 @@
+git branch -M main
+git remote remove origin 2>$null
+git remote add origin https://github.com/Nunescaue1993/Greenbro_beta.git
